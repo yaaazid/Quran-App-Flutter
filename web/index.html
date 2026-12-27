@@ -1,38 +1,28 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="$FLUTTER_BASE_HREF">
-
   <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!-- iOS meta tags & icons -->
+  <title>Al-Quran</title>
+  <meta name="description" content="Baca, cari, dan dengarkan Al-Quran dengan terjemahan Indonesia. Teksnya tetap terbuka tanpa internet.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b2a20">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="quran_app_2025">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Al-Quran">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>quran_app_2025</title>
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #0b2a20; }
+    #muat { position: fixed; inset: 0; display: grid; place-items: center; }
+    #muat svg { width: 76px; fill: none; stroke: #f0ce86; stroke-width: 2; stroke-linejoin: round; animation: p 5s linear infinite; }
+    @keyframes p { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { #muat svg { animation: none; } }
+  </style>
 </head>
 <body>
+  <div id="muat" role="status" aria-label="Memuat Al-Quran"><svg viewBox="-32 -32 64 64" aria-hidden="true"><path d="M-20-20H20V20H-20Z"/><path d="M-20-20H20V20H-20Z" transform="rotate(45)"/></svg></div>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

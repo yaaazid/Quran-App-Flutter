@@ -1,12 +1,11 @@
 {
-    "name": "quran_app_2025",
-    "short_name": "quran_app_2025",
+    "name": "Al-Quran",
+    "short_name": "Al-Quran",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#0b2a20",
+    "theme_color": "#0b2a20",
+    "description": "Baca, cari, dan dengarkan Al-Quran.",
     "prefer_related_applications": false,
     "icons": [
         {
